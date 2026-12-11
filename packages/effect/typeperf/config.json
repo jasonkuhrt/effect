@@ -191,6 +191,17 @@
           "file": "suites/ui/fixtures/context-menu.ts"
         }
       ]
+    },
+    {
+      "name": "rpc",
+      "baseline": "suites/rpc/baseline.ts",
+      "thresholds": "suites/rpc/thresholds.json",
+      "fixtures": [
+        {
+          "name": "group-to-layer-count-300",
+          "file": "suites/rpc/fixtures/group-to-layer-count-300.ts"
+        }
+      ]
     }
   ]
 }
